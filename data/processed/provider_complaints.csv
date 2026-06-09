@@ -1,0 +1,1645 @@
+quarter,quarter_start_date,service,provider,complaints_per_100k,is_industry_average,source_block
+2010 Q4,2010-10-01,Fixed broadband,BT,35.0,False,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,BT,41.0,False,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,BT,43.0,False,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,BT,49.0,False,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,BT,39.0,False,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,BT,37.0,False,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,BT,31.0,False,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,BT,34.0,False,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,BT,29.0,False,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,BT,33.0,False,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,BT,28.0,False,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,BT,40.0,False,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,BT,32.0,False,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,BT,33.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,BT,27.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,BT,27.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,BT,26.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,BT,25.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,BT,22.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,BT,35.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,BT,28.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,BT,31.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,BT,26.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,BT,36.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,BT,33.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,BT,34.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,BT,28.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,BT,25.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,BT,27.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,BT,23.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,BT,15.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,BT,22.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,BT,18.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,BT,15.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,BT,12.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,BT,13.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,BT,12.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,BT,7.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,BT,16.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,BT,14.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,BT,15.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,BT,9.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,BT,8.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,BT,7.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,BT,8.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,BT,12.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,BT,13.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,BT,11.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,BT,11.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,BT,9.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,BT,10.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,BT,11.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,BT,9.0,False,fixed_broadband
+2010 Q4,2010-10-01,Fixed broadband,EE,25.0,False,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,EE,38.0,False,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,EE,36.0,False,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,EE,43.0,False,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,EE,45.0,False,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,EE,36.0,False,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,EE,29.0,False,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,EE,49.0,False,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,EE,72.0,False,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,EE,56.0,False,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,EE,32.0,False,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,EE,45.0,False,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,EE,29.0,False,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,EE,42.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,EE,35.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,EE,33.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,EE,42.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,EE,51.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,EE,45.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,EE,45.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,EE,34.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,EE,34.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,EE,21.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,EE,26.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,EE,26.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,EE,24.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,EE,15.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,EE,10.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,EE,12.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,EE,13.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,EE,8.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,EE,9.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,EE,5.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,EE,6.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,EE,5.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,EE,5.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,EE,3.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,EE,3.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,EE,6.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,EE,4.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,EE,4.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,EE,5.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,EE,3.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,EE,6.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,EE,6.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,EE,7.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,EE,9.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,EE,9.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,EE,14.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,EE,14.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,EE,13.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,EE,12.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,EE,11.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,EE,10.0,False,fixed_broadband
+2010 Q4,2010-10-01,Fixed broadband,Industry Average,35.0,True,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,Industry Average,40.0,True,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,Industry Average,35.0,True,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,Industry Average,36.0,True,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,Industry Average,33.0,True,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,Industry Average,31.0,True,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,Industry Average,24.0,True,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,Industry Average,24.0,True,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,Industry Average,22.0,True,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,Industry Average,22.0,True,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,Industry Average,18.0,True,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,Industry Average,22.0,True,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,Industry Average,18.0,True,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,Industry Average,19.0,True,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,Industry Average,17.0,True,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,Industry Average,17.0,True,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,Industry Average,16.0,True,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,Industry Average,17.0,True,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,Industry Average,16.0,True,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,Industry Average,22.0,True,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,Industry Average,19.0,True,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,Industry Average,19.0,True,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,Industry Average,15.0,True,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,Industry Average,20.0,True,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,Industry Average,21.0,True,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,Industry Average,21.0,True,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,Industry Average,18.0,True,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,Industry Average,18.0,True,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,Industry Average,19.0,True,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,Industry Average,16.0,True,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Industry Average,15.0,True,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Industry Average,15.0,True,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Industry Average,13.0,True,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Industry Average,13.0,True,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Industry Average,14.0,True,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Industry Average,15.0,True,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Industry Average,16.0,True,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,Industry Average,19.0,True,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Industry Average,9.0,True,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Industry Average,11.0,True,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Industry Average,11.0,True,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Industry Average,11.0,True,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Industry Average,15.0,True,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Industry Average,12.0,True,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,Industry Average,9.0,True,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,Industry Average,10.0,True,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,Industry Average,8.0,True,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,NOW Broadband,8.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,NOW Broadband,9.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,NOW Broadband,7.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,NOW Broadband,10.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,NOW Broadband,9.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,NOW Broadband,13.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,NOW Broadband,18.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,NOW Broadband,18.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,NOW Broadband,22.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,NOW Broadband,18.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,NOW Broadband,12.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,NOW Broadband,13.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,NOW Broadband,9.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,NOW Broadband,9.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,Plusnet,20.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,Plusnet,25.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,Plusnet,22.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,Plusnet,22.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,Plusnet,20.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,Plusnet,37.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,Plusnet,32.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,Plusnet,27.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,Plusnet,23.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,Plusnet,31.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,Plusnet,30.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,Plusnet,25.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,Plusnet,20.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,Plusnet,27.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,Plusnet,27.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,Plusnet,20.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,Plusnet,16.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Plusnet,21.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Plusnet,43.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Plusnet,31.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Plusnet,26.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Plusnet,22.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Plusnet,20.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Plusnet,16.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Plusnet,9.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Plusnet,23.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Plusnet,21.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,Plusnet,21.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Plusnet,15.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Plusnet,13.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Plusnet,8.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Plusnet,11.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Plusnet,12.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Plusnet,13.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Plusnet,10.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Plusnet,12.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Plusnet,11.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Plusnet,11.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Plusnet,9.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Plusnet,8.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,Plusnet,6.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,Plusnet,8.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,Plusnet,5.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,Plusnet,5.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,Plusnet,4.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Post Office,9.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Post Office,8.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Post Office,8.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Post Office,7.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Post Office,10.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Post Office,13.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Post Office,16.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Post Office,16.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Post Office,13.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Post Office,18.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Shell Energy,13.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Shell Energy,17.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Shell Energy,15.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Shell Energy,22.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Shell Energy,31.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Shell Energy,27.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Shell Energy,27.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Shell Energy,16.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Shell Energy,13.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Shell Energy,13.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Shell Energy,14.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Shell Energy,6.0,False,fixed_broadband
+2010 Q4,2010-10-01,Fixed broadband,Sky,21.0,False,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,Sky,22.0,False,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,Sky,20.0,False,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,Sky,19.0,False,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,Sky,17.0,False,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,Sky,15.0,False,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,Sky,10.0,False,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,Sky,9.0,False,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,Sky,9.0,False,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,Sky,10.0,False,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,Sky,9.0,False,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,Sky,9.0,False,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,Sky,8.0,False,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,Sky,9.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,Sky,8.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,Sky,8.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,Sky,8.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Sky,4.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Sky,4.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Sky,4.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Sky,3.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Sky,4.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,Sky,5.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,Sky,7.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,Sky,6.0,False,fixed_broadband
+2010 Q4,2010-10-01,Fixed broadband,TalkTalk Group,87.0,False,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,TalkTalk Group,91.0,False,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,TalkTalk Group,67.0,False,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,TalkTalk Group,61.0,False,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,TalkTalk Group,64.0,False,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,TalkTalk Group,60.0,False,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,TalkTalk Group,43.0,False,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,TalkTalk Group,37.0,False,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,TalkTalk Group,34.0,False,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,TalkTalk Group,32.0,False,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,TalkTalk Group,29.0,False,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,TalkTalk Group,27.0,False,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,TalkTalk Group,24.0,False,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,TalkTalk Group,25.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,TalkTalk Group,23.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,TalkTalk Group,24.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,TalkTalk Group,23.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,TalkTalk Group,26.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,TalkTalk Group,27.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,TalkTalk Group,33.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,TalkTalk Group,31.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,TalkTalk Group,30.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,TalkTalk Group,21.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,TalkTalk Group,19.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,TalkTalk Group,29.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,TalkTalk Group,29.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,TalkTalk Group,24.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,TalkTalk Group,30.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,TalkTalk Group,31.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,TalkTalk Group,29.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,TalkTalk Group,24.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,TalkTalk Group,23.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,TalkTalk Group,20.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,TalkTalk Group,24.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,TalkTalk Group,23.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,TalkTalk Group,22.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,TalkTalk Group,19.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,TalkTalk Group,22.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,TalkTalk Group,22.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,TalkTalk Group,18.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,TalkTalk Group,19.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,TalkTalk Group,25.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,TalkTalk Group,19.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,TalkTalk Group,17.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,TalkTalk Group,14.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,TalkTalk Group,14.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,TalkTalk Group,18.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,TalkTalk Group,18.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,TalkTalk Group,18.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,TalkTalk Group,20.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,TalkTalk Group,18.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,TalkTalk Group,15.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,TalkTalk Group,13.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,TalkTalk Group,11.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,TalkTalk Group,10.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,TalkTalk Group,14.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,TalkTalk Group,13.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,TalkTalk Group,13.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,TalkTalk Group,9.0,False,fixed_broadband
+2010 Q4,2010-10-01,Fixed broadband,Virgin Media,10.0,False,fixed_broadband
+2011 Q1,2011-01-01,Fixed broadband,Virgin Media,16.0,False,fixed_broadband
+2011 Q2,2011-04-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2011 Q3,2011-07-01,Fixed broadband,Virgin Media,19.0,False,fixed_broadband
+2011 Q4,2011-10-01,Fixed broadband,Virgin Media,18.0,False,fixed_broadband
+2012 Q1,2012-01-01,Fixed broadband,Virgin Media,17.0,False,fixed_broadband
+2012 Q2,2012-04-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2012 Q3,2012-07-01,Fixed broadband,Virgin Media,12.0,False,fixed_broadband
+2012 Q4,2012-10-01,Fixed broadband,Virgin Media,10.0,False,fixed_broadband
+2013 Q1,2013-01-01,Fixed broadband,Virgin Media,8.0,False,fixed_broadband
+2013 Q2,2013-04-01,Fixed broadband,Virgin Media,6.0,False,fixed_broadband
+2013 Q3,2013-07-01,Fixed broadband,Virgin Media,8.0,False,fixed_broadband
+2013 Q4,2013-10-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2014 Q1,2014-01-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2014 Q2,2014-04-01,Fixed broadband,Virgin Media,6.0,False,fixed_broadband
+2014 Q3,2014-07-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2014 Q4,2014-10-01,Fixed broadband,Virgin Media,6.0,False,fixed_broadband
+2015 Q1,2015-01-01,Fixed broadband,Virgin Media,9.0,False,fixed_broadband
+2015 Q2,2015-04-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2015 Q3,2015-07-01,Fixed broadband,Virgin Media,6.0,False,fixed_broadband
+2015 Q4,2015-10-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2016 Q1,2016-01-01,Fixed broadband,Virgin Media,8.0,False,fixed_broadband
+2016 Q2,2016-04-01,Fixed broadband,Virgin Media,7.0,False,fixed_broadband
+2016 Q3,2016-07-01,Fixed broadband,Virgin Media,11.0,False,fixed_broadband
+2016 Q4,2016-10-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2017 Q1,2017-01-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2017 Q2,2017-04-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2017 Q3,2017-07-01,Fixed broadband,Virgin Media,14.0,False,fixed_broadband
+2017 Q4,2017-10-01,Fixed broadband,Virgin Media,14.0,False,fixed_broadband
+2018 Q1,2018-01-01,Fixed broadband,Virgin Media,12.0,False,fixed_broadband
+2018 Q2,2018-04-01,Fixed broadband,Virgin Media,11.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Virgin Media,14.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Virgin Media,10.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Virgin Media,16.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Virgin Media,20.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Virgin Media,14.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Virgin Media,12.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Virgin Media,20.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Virgin Media,23.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,Virgin Media,33.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Virgin Media,17.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Virgin Media,13.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Virgin Media,18.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Virgin Media,16.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Virgin Media,18.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Virgin Media,14.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Virgin Media,32.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Virgin Media,20.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Virgin Media,18.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,Virgin Media,15.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,Virgin Media,12.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,Virgin Media,11.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,Virgin Media,12.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,Virgin Media,8.0,False,fixed_broadband
+2018 Q3,2018-07-01,Fixed broadband,Vodafone,27.0,False,fixed_broadband
+2018 Q4,2018-10-01,Fixed broadband,Vodafone,25.0,False,fixed_broadband
+2019 Q1,2019-01-01,Fixed broadband,Vodafone,30.0,False,fixed_broadband
+2019 Q2,2019-04-01,Fixed broadband,Vodafone,30.0,False,fixed_broadband
+2019 Q3,2019-07-01,Fixed broadband,Vodafone,26.0,False,fixed_broadband
+2019 Q4,2019-10-01,Fixed broadband,Vodafone,27.0,False,fixed_broadband
+2020 Q1,2020-01-01,Fixed broadband,Vodafone,25.0,False,fixed_broadband
+2020 Q2,2020-04-01,Fixed broadband,Vodafone,22.0,False,fixed_broadband
+2020 Q3,2020-07-01,Fixed broadband,Vodafone,26.0,False,fixed_broadband
+2020 Q4,2020-10-01,Fixed broadband,Vodafone,31.0,False,fixed_broadband
+2021 Q1,2021-01-01,Fixed broadband,Vodafone,25.0,False,fixed_broadband
+2021 Q2,2021-04-01,Fixed broadband,Vodafone,13.0,False,fixed_broadband
+2021 Q3,2021-07-01,Fixed broadband,Vodafone,12.0,False,fixed_broadband
+2021 Q4,2021-10-01,Fixed broadband,Vodafone,13.0,False,fixed_broadband
+2022 Q1,2022-01-01,Fixed broadband,Vodafone,13.0,False,fixed_broadband
+2022 Q2,2022-04-01,Fixed broadband,Vodafone,18.0,False,fixed_broadband
+2022 Q3,2022-07-01,Fixed broadband,Vodafone,12.0,False,fixed_broadband
+2022 Q4,2022-10-01,Fixed broadband,Vodafone,19.0,False,fixed_broadband
+2023 Q1,2023-01-01,Fixed broadband,Vodafone,17.0,False,fixed_broadband
+2023 Q2,2023-04-01,Fixed broadband,Vodafone,24.0,False,fixed_broadband
+2023 Q3,2023-07-01,Fixed broadband,Vodafone,15.0,False,fixed_broadband
+2023 Q4,2023-10-01,Fixed broadband,Vodafone,14.0,False,fixed_broadband
+2024 Q1,2024-01-01,Fixed broadband,Vodafone,16.0,False,fixed_broadband
+2024 Q2,2024-04-01,Fixed broadband,Vodafone,12.0,False,fixed_broadband
+2024 Q3,2024-07-01,Fixed broadband,Vodafone,11.0,False,fixed_broadband
+2024 Q4,2024-10-01,Fixed broadband,Vodafone,11.0,False,fixed_broadband
+2025 Q1,2025-01-01,Fixed broadband,Vodafone,11.0,False,fixed_broadband
+2025 Q2,2025-04-01,Fixed broadband,Vodafone,9.0,False,fixed_broadband
+2010 Q4,2010-10-01,Landline,BT,25.0,False,landline
+2011 Q1,2011-01-01,Landline,BT,28.0,False,landline
+2011 Q2,2011-04-01,Landline,BT,25.0,False,landline
+2011 Q3,2011-07-01,Landline,BT,30.0,False,landline
+2011 Q4,2011-10-01,Landline,BT,24.0,False,landline
+2012 Q1,2012-01-01,Landline,BT,25.0,False,landline
+2012 Q2,2012-04-01,Landline,BT,20.0,False,landline
+2012 Q3,2012-07-01,Landline,BT,21.0,False,landline
+2012 Q4,2012-10-01,Landline,BT,20.0,False,landline
+2013 Q1,2013-01-01,Landline,BT,21.0,False,landline
+2013 Q2,2013-04-01,Landline,BT,18.0,False,landline
+2013 Q3,2013-07-01,Landline,BT,24.0,False,landline
+2013 Q4,2013-10-01,Landline,BT,22.0,False,landline
+2014 Q1,2014-01-01,Landline,BT,23.0,False,landline
+2014 Q2,2014-04-01,Landline,BT,17.0,False,landline
+2014 Q3,2014-07-01,Landline,BT,16.0,False,landline
+2014 Q4,2014-10-01,Landline,BT,15.0,False,landline
+2015 Q1,2015-01-01,Landline,BT,15.0,False,landline
+2015 Q2,2015-04-01,Landline,BT,14.0,False,landline
+2015 Q3,2015-07-01,Landline,BT,22.0,False,landline
+2015 Q4,2015-10-01,Landline,BT,19.0,False,landline
+2016 Q1,2016-01-01,Landline,BT,19.0,False,landline
+2016 Q2,2016-04-01,Landline,BT,15.0,False,landline
+2016 Q3,2016-07-01,Landline,BT,19.0,False,landline
+2016 Q4,2016-10-01,Landline,BT,18.0,False,landline
+2017 Q1,2017-01-01,Landline,BT,20.0,False,landline
+2017 Q2,2017-04-01,Landline,BT,15.0,False,landline
+2017 Q3,2017-07-01,Landline,BT,14.0,False,landline
+2017 Q4,2017-10-01,Landline,BT,16.0,False,landline
+2018 Q1,2018-01-01,Landline,BT,14.0,False,landline
+2018 Q2,2018-04-01,Landline,BT,10.0,False,landline
+2018 Q3,2018-07-01,Landline,BT,13.0,False,landline
+2018 Q4,2018-10-01,Landline,BT,12.0,False,landline
+2019 Q1,2019-01-01,Landline,BT,9.0,False,landline
+2019 Q2,2019-04-01,Landline,BT,7.0,False,landline
+2019 Q3,2019-07-01,Landline,BT,8.0,False,landline
+2019 Q4,2019-10-01,Landline,BT,7.0,False,landline
+2020 Q1,2020-01-01,Landline,BT,7.0,False,landline
+2020 Q2,2020-04-01,Landline,BT,4.0,False,landline
+2020 Q3,2020-07-01,Landline,BT,10.0,False,landline
+2020 Q4,2020-10-01,Landline,BT,8.0,False,landline
+2021 Q1,2021-01-01,Landline,BT,9.0,False,landline
+2021 Q2,2021-04-01,Landline,BT,6.0,False,landline
+2021 Q3,2021-07-01,Landline,BT,6.0,False,landline
+2021 Q4,2021-10-01,Landline,BT,5.0,False,landline
+2022 Q1,2022-01-01,Landline,BT,5.0,False,landline
+2022 Q2,2022-04-01,Landline,BT,5.0,False,landline
+2022 Q3,2022-07-01,Landline,BT,6.0,False,landline
+2022 Q4,2022-10-01,Landline,BT,6.0,False,landline
+2023 Q1,2023-01-01,Landline,BT,8.0,False,landline
+2023 Q2,2023-04-01,Landline,BT,7.0,False,landline
+2023 Q3,2023-07-01,Landline,BT,7.0,False,landline
+2023 Q4,2023-10-01,Landline,BT,7.0,False,landline
+2024 Q1,2024-01-01,Landline,BT,5.0,False,landline
+2024 Q2,2024-04-01,Landline,BT,7.0,False,landline
+2024 Q3,2024-07-01,Landline,BT,6.0,False,landline
+2024 Q4,2024-10-01,Landline,BT,7.0,False,landline
+2025 Q1,2025-01-01,Landline,BT,7.0,False,landline
+2025 Q2,2025-04-01,Landline,BT,4.0,False,landline
+2014 Q2,2014-04-01,Landline,EE,29.0,False,landline
+2014 Q3,2014-07-01,Landline,EE,32.0,False,landline
+2014 Q4,2014-10-01,Landline,EE,36.0,False,landline
+2015 Q1,2015-01-01,Landline,EE,39.0,False,landline
+2015 Q2,2015-04-01,Landline,EE,34.0,False,landline
+2015 Q3,2015-07-01,Landline,EE,34.0,False,landline
+2015 Q4,2015-10-01,Landline,EE,25.0,False,landline
+2016 Q1,2016-01-01,Landline,EE,22.0,False,landline
+2016 Q2,2016-04-01,Landline,EE,15.0,False,landline
+2016 Q3,2016-07-01,Landline,EE,20.0,False,landline
+2016 Q4,2016-10-01,Landline,EE,19.0,False,landline
+2017 Q1,2017-01-01,Landline,EE,19.0,False,landline
+2017 Q2,2017-04-01,Landline,EE,10.0,False,landline
+2017 Q3,2017-07-01,Landline,EE,7.0,False,landline
+2017 Q4,2017-10-01,Landline,EE,7.0,False,landline
+2018 Q1,2018-01-01,Landline,EE,9.0,False,landline
+2018 Q2,2018-04-01,Landline,EE,5.0,False,landline
+2018 Q3,2018-07-01,Landline,EE,6.0,False,landline
+2018 Q4,2018-10-01,Landline,EE,5.0,False,landline
+2019 Q1,2019-01-01,Landline,EE,4.0,False,landline
+2019 Q2,2019-04-01,Landline,EE,4.0,False,landline
+2019 Q3,2019-07-01,Landline,EE,4.0,False,landline
+2019 Q4,2019-10-01,Landline,EE,5.0,False,landline
+2020 Q1,2020-01-01,Landline,EE,2.0,False,landline
+2020 Q2,2020-04-01,Landline,EE,2.0,False,landline
+2020 Q3,2020-07-01,Landline,EE,5.0,False,landline
+2020 Q4,2020-10-01,Landline,EE,3.0,False,landline
+2021 Q1,2021-01-01,Landline,EE,5.0,False,landline
+2021 Q2,2021-04-01,Landline,EE,2.0,False,landline
+2021 Q3,2021-07-01,Landline,EE,3.0,False,landline
+2021 Q4,2021-10-01,Landline,EE,3.0,False,landline
+2022 Q1,2022-01-01,Landline,EE,1.0,False,landline
+2022 Q2,2022-04-01,Landline,EE,3.0,False,landline
+2022 Q3,2022-07-01,Landline,EE,3.0,False,landline
+2022 Q4,2022-10-01,Landline,EE,3.0,False,landline
+2023 Q1,2023-01-01,Landline,EE,5.0,False,landline
+2023 Q2,2023-04-01,Landline,EE,6.0,False,landline
+2023 Q3,2023-07-01,Landline,EE,5.0,False,landline
+2023 Q4,2023-10-01,Landline,EE,3.0,False,landline
+2024 Q1,2024-01-01,Landline,EE,11.0,False,landline
+2024 Q2,2024-04-01,Landline,EE,15.0,False,landline
+2024 Q3,2024-07-01,Landline,EE,8.0,False,landline
+2024 Q4,2024-10-01,Landline,EE,8.0,False,landline
+2025 Q1,2025-01-01,Landline,EE,8.0,False,landline
+2025 Q2,2025-04-01,Landline,EE,8.0,False,landline
+2010 Q4,2010-10-01,Landline,Industry Average,42.0,True,landline
+2011 Q1,2011-01-01,Landline,Industry Average,38.0,True,landline
+2011 Q2,2011-04-01,Landline,Industry Average,32.0,True,landline
+2011 Q3,2011-07-01,Landline,Industry Average,34.0,True,landline
+2011 Q4,2011-10-01,Landline,Industry Average,30.0,True,landline
+2012 Q1,2012-01-01,Landline,Industry Average,29.0,True,landline
+2012 Q2,2012-04-01,Landline,Industry Average,23.0,True,landline
+2012 Q3,2012-07-01,Landline,Industry Average,21.0,True,landline
+2012 Q4,2012-10-01,Landline,Industry Average,20.0,True,landline
+2013 Q1,2013-01-01,Landline,Industry Average,20.0,True,landline
+2013 Q2,2013-04-01,Landline,Industry Average,17.0,True,landline
+2013 Q3,2013-07-01,Landline,Industry Average,19.0,True,landline
+2013 Q4,2013-10-01,Landline,Industry Average,17.0,True,landline
+2014 Q1,2014-01-01,Landline,Industry Average,18.0,True,landline
+2014 Q2,2014-04-01,Landline,Industry Average,14.0,True,landline
+2014 Q3,2014-07-01,Landline,Industry Average,14.0,True,landline
+2014 Q4,2014-10-01,Landline,Industry Average,14.0,True,landline
+2015 Q1,2015-01-01,Landline,Industry Average,13.0,True,landline
+2015 Q2,2015-04-01,Landline,Industry Average,13.0,True,landline
+2015 Q3,2015-07-01,Landline,Industry Average,17.0,True,landline
+2015 Q4,2015-10-01,Landline,Industry Average,15.0,True,landline
+2016 Q1,2016-01-01,Landline,Industry Average,15.0,True,landline
+2016 Q2,2016-04-01,Landline,Industry Average,12.0,True,landline
+2016 Q3,2016-07-01,Landline,Industry Average,14.0,True,landline
+2016 Q4,2016-10-01,Landline,Industry Average,15.0,True,landline
+2017 Q1,2017-01-01,Landline,Industry Average,16.0,True,landline
+2017 Q2,2017-04-01,Landline,Industry Average,12.0,True,landline
+2017 Q3,2017-07-01,Landline,Industry Average,13.0,True,landline
+2017 Q4,2017-10-01,Landline,Industry Average,13.0,True,landline
+2018 Q1,2018-01-01,Landline,Industry Average,12.0,True,landline
+2018 Q2,2018-04-01,Landline,Industry Average,9.0,True,landline
+2018 Q3,2018-07-01,Landline,Industry Average,11.0,True,landline
+2018 Q4,2018-10-01,Landline,Industry Average,11.0,True,landline
+2019 Q1,2019-01-01,Landline,Industry Average,10.0,True,landline
+2019 Q2,2019-04-01,Landline,Industry Average,10.0,True,landline
+2019 Q3,2019-07-01,Landline,Industry Average,10.0,True,landline
+2019 Q4,2019-10-01,Landline,Industry Average,9.0,True,landline
+2020 Q1,2020-01-01,Landline,Industry Average,8.0,True,landline
+2020 Q2,2020-04-01,Landline,Industry Average,7.0,True,landline
+2020 Q3,2020-07-01,Landline,Industry Average,9.0,True,landline
+2020 Q4,2020-10-01,Landline,Industry Average,9.0,True,landline
+2021 Q1,2021-01-01,Landline,Industry Average,11.0,True,landline
+2021 Q2,2021-04-01,Landline,Industry Average,7.0,True,landline
+2021 Q3,2021-07-01,Landline,Industry Average,6.0,True,landline
+2021 Q4,2021-10-01,Landline,Industry Average,6.0,True,landline
+2022 Q1,2022-01-01,Landline,Industry Average,6.0,True,landline
+2022 Q2,2022-04-01,Landline,Industry Average,6.0,True,landline
+2022 Q3,2022-07-01,Landline,Industry Average,7.0,True,landline
+2022 Q4,2022-10-01,Landline,Industry Average,6.0,True,landline
+2023 Q1,2023-01-01,Landline,Industry Average,7.0,True,landline
+2023 Q2,2023-04-01,Landline,Industry Average,7.0,True,landline
+2023 Q3,2023-07-01,Landline,Industry Average,8.0,True,landline
+2023 Q4,2023-10-01,Landline,Industry Average,7.0,True,landline
+2024 Q1,2024-01-01,Landline,Industry Average,6.0,True,landline
+2024 Q2,2024-04-01,Landline,Industry Average,5.0,True,landline
+2024 Q3,2024-07-01,Landline,Industry Average,5.0,True,landline
+2024 Q4,2024-10-01,Landline,Industry Average,5.0,True,landline
+2025 Q1,2025-01-01,Landline,Industry Average,5.0,True,landline
+2025 Q2,2025-04-01,Landline,Industry Average,4.0,True,landline
+2022 Q1,2022-01-01,Landline,NOW Broadband,5.0,False,landline
+2022 Q2,2022-04-01,Landline,NOW Broadband,8.0,False,landline
+2022 Q3,2022-07-01,Landline,NOW Broadband,5.0,False,landline
+2022 Q4,2022-10-01,Landline,NOW Broadband,5.0,False,landline
+2023 Q1,2023-01-01,Landline,NOW Broadband,6.0,False,landline
+2023 Q2,2023-04-01,Landline,NOW Broadband,7.0,False,landline
+2023 Q3,2023-07-01,Landline,NOW Broadband,11.0,False,landline
+2023 Q4,2023-10-01,Landline,NOW Broadband,10.0,False,landline
+2024 Q1,2024-01-01,Landline,NOW Broadband,12.0,False,landline
+2024 Q2,2024-04-01,Landline,NOW Broadband,10.0,False,landline
+2024 Q3,2024-07-01,Landline,NOW Broadband,7.0,False,landline
+2024 Q4,2024-10-01,Landline,NOW Broadband,9.0,False,landline
+2025 Q1,2025-01-01,Landline,NOW Broadband,4.0,False,landline
+2025 Q2,2025-04-01,Landline,NOW Broadband,3.0,False,landline
+2014 Q2,2014-04-01,Landline,Plusnet,22.0,False,landline
+2014 Q3,2014-07-01,Landline,Plusnet,25.0,False,landline
+2014 Q4,2014-10-01,Landline,Plusnet,25.0,False,landline
+2015 Q1,2015-01-01,Landline,Plusnet,20.0,False,landline
+2015 Q2,2015-04-01,Landline,Plusnet,20.0,False,landline
+2015 Q3,2015-07-01,Landline,Plusnet,33.0,False,landline
+2015 Q4,2015-10-01,Landline,Plusnet,25.0,False,landline
+2016 Q1,2016-01-01,Landline,Plusnet,21.0,False,landline
+2016 Q2,2016-04-01,Landline,Plusnet,18.0,False,landline
+2016 Q3,2016-07-01,Landline,Plusnet,25.0,False,landline
+2016 Q4,2016-10-01,Landline,Plusnet,24.0,False,landline
+2017 Q1,2017-01-01,Landline,Plusnet,21.0,False,landline
+2017 Q2,2017-04-01,Landline,Plusnet,14.0,False,landline
+2017 Q3,2017-07-01,Landline,Plusnet,21.0,False,landline
+2017 Q4,2017-10-01,Landline,Plusnet,21.0,False,landline
+2018 Q1,2018-01-01,Landline,Plusnet,15.0,False,landline
+2018 Q2,2018-04-01,Landline,Plusnet,11.0,False,landline
+2018 Q3,2018-07-01,Landline,Plusnet,17.0,False,landline
+2018 Q4,2018-10-01,Landline,Plusnet,33.0,False,landline
+2019 Q1,2019-01-01,Landline,Plusnet,24.0,False,landline
+2019 Q2,2019-04-01,Landline,Plusnet,20.0,False,landline
+2019 Q3,2019-07-01,Landline,Plusnet,17.0,False,landline
+2019 Q4,2019-10-01,Landline,Plusnet,17.0,False,landline
+2020 Q1,2020-01-01,Landline,Plusnet,14.0,False,landline
+2020 Q2,2020-04-01,Landline,Plusnet,8.0,False,landline
+2020 Q3,2020-07-01,Landline,Plusnet,14.0,False,landline
+2020 Q4,2020-10-01,Landline,Plusnet,13.0,False,landline
+2021 Q1,2021-01-01,Landline,Plusnet,12.0,False,landline
+2021 Q2,2021-04-01,Landline,Plusnet,8.0,False,landline
+2021 Q3,2021-07-01,Landline,Plusnet,8.0,False,landline
+2021 Q4,2021-10-01,Landline,Plusnet,6.0,False,landline
+2022 Q1,2022-01-01,Landline,Plusnet,6.0,False,landline
+2022 Q2,2022-04-01,Landline,Plusnet,8.0,False,landline
+2022 Q3,2022-07-01,Landline,Plusnet,8.0,False,landline
+2022 Q4,2022-10-01,Landline,Plusnet,7.0,False,landline
+2023 Q1,2023-01-01,Landline,Plusnet,7.0,False,landline
+2023 Q2,2023-04-01,Landline,Plusnet,7.0,False,landline
+2023 Q3,2023-07-01,Landline,Plusnet,7.0,False,landline
+2023 Q4,2023-10-01,Landline,Plusnet,6.0,False,landline
+2024 Q1,2024-01-01,Landline,Plusnet,5.0,False,landline
+2024 Q2,2024-04-01,Landline,Plusnet,5.0,False,landline
+2024 Q3,2024-07-01,Landline,Plusnet,6.0,False,landline
+2024 Q4,2024-10-01,Landline,Plusnet,4.0,False,landline
+2025 Q1,2025-01-01,Landline,Plusnet,3.0,False,landline
+2025 Q2,2025-04-01,Landline,Plusnet,3.0,False,landline
+2014 Q2,2014-04-01,Landline,Post Office HomePhone,21.0,False,landline
+2014 Q3,2014-07-01,Landline,Post Office HomePhone,14.0,False,landline
+2014 Q4,2014-10-01,Landline,Post Office HomePhone,23.0,False,landline
+2015 Q1,2015-01-01,Landline,Post Office HomePhone,13.0,False,landline
+2015 Q2,2015-04-01,Landline,Post Office HomePhone,18.0,False,landline
+2015 Q3,2015-07-01,Landline,Post Office HomePhone,19.0,False,landline
+2015 Q4,2015-10-01,Landline,Post Office HomePhone,20.0,False,landline
+2016 Q1,2016-01-01,Landline,Post Office HomePhone,29.0,False,landline
+2016 Q2,2016-04-01,Landline,Post Office HomePhone,17.0,False,landline
+2016 Q3,2016-07-01,Landline,Post Office HomePhone,20.0,False,landline
+2016 Q4,2016-10-01,Landline,Post Office HomePhone,23.0,False,landline
+2017 Q1,2017-01-01,Landline,Post Office HomePhone,21.0,False,landline
+2017 Q2,2017-04-01,Landline,Post Office HomePhone,17.0,False,landline
+2017 Q3,2017-07-01,Landline,Post Office HomePhone,24.0,False,landline
+2017 Q4,2017-10-01,Landline,Post Office HomePhone,21.0,False,landline
+2018 Q1,2018-01-01,Landline,Post Office HomePhone,12.0,False,landline
+2018 Q2,2018-04-01,Landline,Post Office HomePhone,16.0,False,landline
+2018 Q3,2018-07-01,Landline,Post Office HomePhone,9.0,False,landline
+2018 Q4,2018-10-01,Landline,Post Office HomePhone,9.0,False,landline
+2019 Q1,2019-01-01,Landline,Post Office HomePhone,8.0,False,landline
+2019 Q2,2019-04-01,Landline,Post Office HomePhone,6.0,False,landline
+2019 Q3,2019-07-01,Landline,Post Office HomePhone,9.0,False,landline
+2019 Q4,2019-10-01,Landline,Post Office HomePhone,11.0,False,landline
+2020 Q1,2020-01-01,Landline,Post Office HomePhone,9.0,False,landline
+2020 Q2,2020-04-01,Landline,Post Office HomePhone,8.0,False,landline
+2020 Q3,2020-07-01,Landline,Post Office HomePhone,9.0,False,landline
+2020 Q4,2020-10-01,Landline,Post Office HomePhone,15.0,False,landline
+2021 Q2,2021-04-01,Landline,Shell Energy,10.0,False,landline
+2021 Q3,2021-07-01,Landline,Shell Energy,9.0,False,landline
+2021 Q4,2021-10-01,Landline,Shell Energy,9.0,False,landline
+2022 Q1,2022-01-01,Landline,Shell Energy,20.0,False,landline
+2022 Q2,2022-04-01,Landline,Shell Energy,23.0,False,landline
+2022 Q3,2022-07-01,Landline,Shell Energy,20.0,False,landline
+2022 Q4,2022-10-01,Landline,Shell Energy,25.0,False,landline
+2023 Q1,2023-01-01,Landline,Shell Energy,10.0,False,landline
+2023 Q2,2023-04-01,Landline,Shell Energy,10.0,False,landline
+2023 Q3,2023-07-01,Landline,Shell Energy,8.0,False,landline
+2023 Q4,2023-10-01,Landline,Shell Energy,12.0,False,landline
+2024 Q1,2024-01-01,Landline,Shell Energy,4.0,False,landline
+2010 Q4,2010-10-01,Landline,Sky,41.0,False,landline
+2011 Q1,2011-01-01,Landline,Sky,26.0,False,landline
+2011 Q2,2011-04-01,Landline,Sky,24.0,False,landline
+2011 Q3,2011-07-01,Landline,Sky,28.0,False,landline
+2011 Q4,2011-10-01,Landline,Sky,22.0,False,landline
+2012 Q1,2012-01-01,Landline,Sky,19.0,False,landline
+2012 Q2,2012-04-01,Landline,Sky,14.0,False,landline
+2012 Q3,2012-07-01,Landline,Sky,12.0,False,landline
+2012 Q4,2012-10-01,Landline,Sky,13.0,False,landline
+2013 Q1,2013-01-01,Landline,Sky,12.0,False,landline
+2013 Q2,2013-04-01,Landline,Sky,12.0,False,landline
+2013 Q3,2013-07-01,Landline,Sky,11.0,False,landline
+2013 Q4,2013-10-01,Landline,Sky,9.0,False,landline
+2014 Q1,2014-01-01,Landline,Sky,10.0,False,landline
+2014 Q2,2014-04-01,Landline,Sky,8.0,False,landline
+2014 Q3,2014-07-01,Landline,Sky,6.0,False,landline
+2014 Q4,2014-10-01,Landline,Sky,7.0,False,landline
+2015 Q1,2015-01-01,Landline,Sky,5.0,False,landline
+2015 Q2,2015-04-01,Landline,Sky,6.0,False,landline
+2015 Q3,2015-07-01,Landline,Sky,7.0,False,landline
+2015 Q4,2015-10-01,Landline,Sky,7.0,False,landline
+2016 Q1,2016-01-01,Landline,Sky,6.0,False,landline
+2016 Q2,2016-04-01,Landline,Sky,5.0,False,landline
+2016 Q3,2016-07-01,Landline,Sky,6.0,False,landline
+2016 Q4,2016-10-01,Landline,Sky,7.0,False,landline
+2017 Q1,2017-01-01,Landline,Sky,8.0,False,landline
+2017 Q2,2017-04-01,Landline,Sky,6.0,False,landline
+2017 Q3,2017-07-01,Landline,Sky,6.0,False,landline
+2017 Q4,2017-10-01,Landline,Sky,6.0,False,landline
+2018 Q1,2018-01-01,Landline,Sky,5.0,False,landline
+2018 Q2,2018-04-01,Landline,Sky,4.0,False,landline
+2018 Q3,2018-07-01,Landline,Sky,5.0,False,landline
+2018 Q4,2018-10-01,Landline,Sky,4.0,False,landline
+2019 Q1,2019-01-01,Landline,Sky,5.0,False,landline
+2019 Q2,2019-04-01,Landline,Sky,5.0,False,landline
+2019 Q3,2019-07-01,Landline,Sky,5.0,False,landline
+2019 Q4,2019-10-01,Landline,Sky,4.0,False,landline
+2020 Q1,2020-01-01,Landline,Sky,5.0,False,landline
+2020 Q2,2020-04-01,Landline,Sky,3.0,False,landline
+2020 Q3,2020-07-01,Landline,Sky,4.0,False,landline
+2020 Q4,2020-10-01,Landline,Sky,4.0,False,landline
+2021 Q1,2021-01-01,Landline,Sky,5.0,False,landline
+2021 Q2,2021-04-01,Landline,Sky,3.0,False,landline
+2021 Q3,2021-07-01,Landline,Sky,3.0,False,landline
+2021 Q4,2021-10-01,Landline,Sky,2.0,False,landline
+2022 Q1,2022-01-01,Landline,Sky,2.0,False,landline
+2022 Q2,2022-04-01,Landline,Sky,2.0,False,landline
+2022 Q3,2022-07-01,Landline,Sky,3.0,False,landline
+2022 Q4,2022-10-01,Landline,Sky,2.0,False,landline
+2023 Q1,2023-01-01,Landline,Sky,3.0,False,landline
+2023 Q2,2023-04-01,Landline,Sky,2.0,False,landline
+2023 Q3,2023-07-01,Landline,Sky,2.0,False,landline
+2023 Q4,2023-10-01,Landline,Sky,2.0,False,landline
+2024 Q1,2024-01-01,Landline,Sky,2.0,False,landline
+2024 Q2,2024-04-01,Landline,Sky,2.0,False,landline
+2024 Q3,2024-07-01,Landline,Sky,2.0,False,landline
+2024 Q4,2024-10-01,Landline,Sky,2.0,False,landline
+2025 Q1,2025-01-01,Landline,Sky,2.0,False,landline
+2025 Q2,2025-04-01,Landline,Sky,2.0,False,landline
+2010 Q4,2010-10-01,Landline,TalkTalk Group,141.0,False,landline
+2011 Q1,2011-01-01,Landline,TalkTalk Group,119.0,False,landline
+2011 Q2,2011-04-01,Landline,TalkTalk Group,88.0,False,landline
+2011 Q3,2011-07-01,Landline,TalkTalk Group,82.0,False,landline
+2011 Q4,2011-10-01,Landline,TalkTalk Group,81.0,False,landline
+2012 Q1,2012-01-01,Landline,TalkTalk Group,77.0,False,landline
+2012 Q2,2012-04-01,Landline,TalkTalk Group,56.0,False,landline
+2012 Q3,2012-07-01,Landline,TalkTalk Group,41.0,False,landline
+2012 Q4,2012-10-01,Landline,TalkTalk Group,38.0,False,landline
+2013 Q1,2013-01-01,Landline,TalkTalk Group,40.0,False,landline
+2013 Q2,2013-04-01,Landline,TalkTalk Group,33.0,False,landline
+2013 Q3,2013-07-01,Landline,TalkTalk Group,31.0,False,landline
+2013 Q4,2013-10-01,Landline,TalkTalk Group,26.0,False,landline
+2014 Q1,2014-01-01,Landline,TalkTalk Group,28.0,False,landline
+2014 Q2,2014-04-01,Landline,TalkTalk Group,22.0,False,landline
+2014 Q3,2014-07-01,Landline,TalkTalk Group,23.0,False,landline
+2014 Q4,2014-10-01,Landline,TalkTalk Group,24.0,False,landline
+2015 Q1,2015-01-01,Landline,TalkTalk Group,23.0,False,landline
+2015 Q2,2015-04-01,Landline,TalkTalk Group,28.0,False,landline
+2015 Q3,2015-07-01,Landline,TalkTalk Group,28.0,False,landline
+2015 Q4,2015-10-01,Landline,TalkTalk Group,30.0,False,landline
+2016 Q1,2016-01-01,Landline,TalkTalk Group,28.0,False,landline
+2016 Q2,2016-04-01,Landline,TalkTalk Group,18.0,False,landline
+2016 Q3,2016-07-01,Landline,TalkTalk Group,16.0,False,landline
+2016 Q4,2016-10-01,Landline,TalkTalk Group,24.0,False,landline
+2017 Q1,2017-01-01,Landline,TalkTalk Group,22.0,False,landline
+2017 Q2,2017-04-01,Landline,TalkTalk Group,17.0,False,landline
+2017 Q3,2017-07-01,Landline,TalkTalk Group,21.0,False,landline
+2017 Q4,2017-10-01,Landline,TalkTalk Group,23.0,False,landline
+2018 Q1,2018-01-01,Landline,TalkTalk Group,20.0,False,landline
+2018 Q2,2018-04-01,Landline,TalkTalk Group,17.0,False,landline
+2018 Q3,2018-07-01,Landline,TalkTalk Group,18.0,False,landline
+2018 Q4,2018-10-01,Landline,TalkTalk Group,16.0,False,landline
+2019 Q1,2019-01-01,Landline,TalkTalk Group,19.0,False,landline
+2019 Q2,2019-04-01,Landline,TalkTalk Group,18.0,False,landline
+2019 Q3,2019-07-01,Landline,TalkTalk Group,17.0,False,landline
+2019 Q4,2019-10-01,Landline,TalkTalk Group,15.0,False,landline
+2020 Q1,2020-01-01,Landline,TalkTalk Group,17.0,False,landline
+2020 Q2,2020-04-01,Landline,TalkTalk Group,17.0,False,landline
+2020 Q3,2020-07-01,Landline,TalkTalk Group,12.0,False,landline
+2020 Q4,2020-10-01,Landline,TalkTalk Group,14.0,False,landline
+2021 Q1,2021-01-01,Landline,TalkTalk Group,17.0,False,landline
+2021 Q2,2021-04-01,Landline,TalkTalk Group,13.0,False,landline
+2021 Q3,2021-07-01,Landline,TalkTalk Group,11.0,False,landline
+2021 Q4,2021-10-01,Landline,TalkTalk Group,10.0,False,landline
+2022 Q1,2022-01-01,Landline,TalkTalk Group,10.0,False,landline
+2022 Q2,2022-04-01,Landline,TalkTalk Group,11.0,False,landline
+2022 Q3,2022-07-01,Landline,TalkTalk Group,11.0,False,landline
+2022 Q4,2022-10-01,Landline,TalkTalk Group,11.0,False,landline
+2023 Q1,2023-01-01,Landline,TalkTalk Group,13.0,False,landline
+2023 Q2,2023-04-01,Landline,TalkTalk Group,10.0,False,landline
+2023 Q3,2023-07-01,Landline,TalkTalk Group,10.0,False,landline
+2023 Q4,2023-10-01,Landline,TalkTalk Group,8.0,False,landline
+2024 Q1,2024-01-01,Landline,TalkTalk Group,8.0,False,landline
+2024 Q2,2024-04-01,Landline,TalkTalk Group,5.0,False,landline
+2024 Q3,2024-07-01,Landline,TalkTalk Group,8.0,False,landline
+2024 Q4,2024-10-01,Landline,TalkTalk Group,7.0,False,landline
+2025 Q1,2025-01-01,Landline,TalkTalk Group,8.0,False,landline
+2025 Q2,2025-04-01,Landline,TalkTalk Group,6.0,False,landline
+2024 Q1,2024-01-01,Landline,Utility Warehouse,1.0,False,landline
+2024 Q2,2024-04-01,Landline,Utility Warehouse,0.0,False,landline
+2024 Q3,2024-07-01,Landline,Utility Warehouse,1.0,False,landline
+2024 Q4,2024-10-01,Landline,Utility Warehouse,1.0,False,landline
+2025 Q1,2025-01-01,Landline,Utility Warehouse,1.0,False,landline
+2025 Q2,2025-04-01,Landline,Utility Warehouse,0.0,False,landline
+2010 Q4,2010-10-01,Landline,Virgin Media,15.0,False,landline
+2011 Q1,2011-01-01,Landline,Virgin Media,15.0,False,landline
+2011 Q2,2011-04-01,Landline,Virgin Media,15.0,False,landline
+2011 Q3,2011-07-01,Landline,Virgin Media,19.0,False,landline
+2011 Q4,2011-10-01,Landline,Virgin Media,17.0,False,landline
+2012 Q1,2012-01-01,Landline,Virgin Media,16.0,False,landline
+2012 Q2,2012-04-01,Landline,Virgin Media,14.0,False,landline
+2012 Q3,2012-07-01,Landline,Virgin Media,12.0,False,landline
+2012 Q4,2012-10-01,Landline,Virgin Media,11.0,False,landline
+2013 Q1,2013-01-01,Landline,Virgin Media,10.0,False,landline
+2013 Q2,2013-04-01,Landline,Virgin Media,6.0,False,landline
+2013 Q3,2013-07-01,Landline,Virgin Media,8.0,False,landline
+2013 Q4,2013-10-01,Landline,Virgin Media,6.0,False,landline
+2014 Q1,2014-01-01,Landline,Virgin Media,7.0,False,landline
+2014 Q2,2014-04-01,Landline,Virgin Media,6.0,False,landline
+2014 Q3,2014-07-01,Landline,Virgin Media,6.0,False,landline
+2014 Q4,2014-10-01,Landline,Virgin Media,6.0,False,landline
+2015 Q1,2015-01-01,Landline,Virgin Media,7.0,False,landline
+2015 Q2,2015-04-01,Landline,Virgin Media,7.0,False,landline
+2015 Q3,2015-07-01,Landline,Virgin Media,6.0,False,landline
+2015 Q4,2015-10-01,Landline,Virgin Media,5.0,False,landline
+2016 Q1,2016-01-01,Landline,Virgin Media,6.0,False,landline
+2016 Q2,2016-04-01,Landline,Virgin Media,6.0,False,landline
+2016 Q3,2016-07-01,Landline,Virgin Media,10.0,False,landline
+2016 Q4,2016-10-01,Landline,Virgin Media,13.0,False,landline
+2017 Q1,2017-01-01,Landline,Virgin Media,12.0,False,landline
+2017 Q2,2017-04-01,Landline,Virgin Media,11.0,False,landline
+2017 Q3,2017-07-01,Landline,Virgin Media,12.0,False,landline
+2017 Q4,2017-10-01,Landline,Virgin Media,11.0,False,landline
+2018 Q1,2018-01-01,Landline,Virgin Media,11.0,False,landline
+2018 Q2,2018-04-01,Landline,Virgin Media,10.0,False,landline
+2018 Q3,2018-07-01,Landline,Virgin Media,12.0,False,landline
+2018 Q4,2018-10-01,Landline,Virgin Media,11.0,False,landline
+2019 Q1,2019-01-01,Landline,Virgin Media,9.0,False,landline
+2019 Q2,2019-04-01,Landline,Virgin Media,13.0,False,landline
+2019 Q3,2019-07-01,Landline,Virgin Media,16.0,False,landline
+2019 Q4,2019-10-01,Landline,Virgin Media,11.0,False,landline
+2020 Q1,2020-01-01,Landline,Virgin Media,10.0,False,landline
+2020 Q2,2020-04-01,Landline,Virgin Media,10.0,False,landline
+2020 Q3,2020-07-01,Landline,Virgin Media,13.0,False,landline
+2020 Q4,2020-10-01,Landline,Virgin Media,13.0,False,landline
+2021 Q1,2021-01-01,Landline,Virgin Media,19.0,False,landline
+2021 Q2,2021-04-01,Landline,Virgin Media,10.0,False,landline
+2021 Q3,2021-07-01,Landline,Virgin Media,8.0,False,landline
+2021 Q4,2021-10-01,Landline,Virgin Media,8.0,False,landline
+2022 Q1,2022-01-01,Landline,Virgin Media,11.0,False,landline
+2022 Q2,2022-04-01,Landline,Virgin Media,10.0,False,landline
+2022 Q3,2022-07-01,Landline,Virgin Media,11.0,False,landline
+2022 Q4,2022-10-01,Landline,Virgin Media,7.0,False,landline
+2023 Q1,2023-01-01,Landline,Virgin Media,9.0,False,landline
+2023 Q2,2023-04-01,Landline,Virgin Media,10.0,False,landline
+2023 Q3,2023-07-01,Landline,Virgin Media,19.0,False,landline
+2023 Q4,2023-10-01,Landline,Virgin Media,13.0,False,landline
+2024 Q1,2024-01-01,Landline,Virgin Media,11.0,False,landline
+2024 Q2,2024-04-01,Landline,Virgin Media,8.0,False,landline
+2024 Q3,2024-07-01,Landline,Virgin Media,7.0,False,landline
+2024 Q4,2024-10-01,Landline,Virgin Media,6.0,False,landline
+2025 Q1,2025-01-01,Landline,Virgin Media,5.0,False,landline
+2025 Q2,2025-04-01,Landline,Virgin Media,4.0,False,landline
+2018 Q3,2018-07-01,Landline,Vodafone,19.0,False,landline
+2018 Q4,2018-10-01,Landline,Vodafone,14.0,False,landline
+2019 Q1,2019-01-01,Landline,Vodafone,15.0,False,landline
+2019 Q2,2019-04-01,Landline,Vodafone,17.0,False,landline
+2019 Q3,2019-07-01,Landline,Vodafone,18.0,False,landline
+2019 Q4,2019-10-01,Landline,Vodafone,14.0,False,landline
+2020 Q1,2020-01-01,Landline,Vodafone,13.0,False,landline
+2020 Q2,2020-04-01,Landline,Vodafone,13.0,False,landline
+2020 Q3,2020-07-01,Landline,Vodafone,11.0,False,landline
+2020 Q4,2020-10-01,Landline,Vodafone,15.0,False,landline
+2021 Q1,2021-01-01,Landline,Vodafone,11.0,False,landline
+2021 Q2,2021-04-01,Landline,Vodafone,7.0,False,landline
+2021 Q3,2021-07-01,Landline,Vodafone,4.0,False,landline
+2021 Q4,2021-10-01,Landline,Vodafone,6.0,False,landline
+2022 Q1,2022-01-01,Landline,Vodafone,8.0,False,landline
+2022 Q2,2022-04-01,Landline,Vodafone,10.0,False,landline
+2022 Q3,2022-07-01,Landline,Vodafone,7.0,False,landline
+2022 Q4,2022-10-01,Landline,Vodafone,8.0,False,landline
+2023 Q1,2023-01-01,Landline,Vodafone,7.0,False,landline
+2023 Q2,2023-04-01,Landline,Vodafone,8.0,False,landline
+2023 Q3,2023-07-01,Landline,Vodafone,7.0,False,landline
+2023 Q4,2023-10-01,Landline,Vodafone,4.0,False,landline
+2024 Q1,2024-01-01,Landline,Vodafone,5.0,False,landline
+2024 Q2,2024-04-01,Landline,Vodafone,3.0,False,landline
+2024 Q3,2024-07-01,Landline,Vodafone,3.0,False,landline
+2024 Q4,2024-10-01,Landline,Vodafone,3.0,False,landline
+2025 Q1,2025-01-01,Landline,Vodafone,3.0,False,landline
+2025 Q2,2025-04-01,Landline,Vodafone,3.0,False,landline
+2017 Q1,2017-01-01,Mobile pay-monthly,BT Mobile,14.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,BT Mobile,11.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,BT Mobile,9.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,BT Mobile,11.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,BT Mobile,8.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,BT Mobile,8.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,BT Mobile,7.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,BT Mobile,6.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,BT Mobile,3.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,BT Mobile,1.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,BT Mobile,2.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,BT Mobile,2.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,BT Mobile,3.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,BT Mobile,4.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,BT Mobile,7.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,BT Mobile,8.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,BT Mobile,5.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,BT Mobile,3.0,False,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",18.0,False,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",19.0,False,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",17.0,False,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",17.0,False,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",15.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",16.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",14.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",12.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",10.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",8.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",9.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",7.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",6.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",4.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",5.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",4.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",4.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",3.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",2.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,"EE (aggregrate of T-Mobile, Orange & 4GEE)",1.0,False,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,Industry Average,12.0,True,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,Industry Average,11.0,True,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,Industry Average,11.0,True,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,Industry Average,10.0,True,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,Industry Average,10.0,True,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Industry Average,8.0,True,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Industry Average,8.0,True,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Industry Average,9.0,True,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Industry Average,8.0,True,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Industry Average,7.0,True,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Industry Average,8.0,True,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Industry Average,9.0,True,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Industry Average,9.0,True,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Industry Average,7.0,True,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Industry Average,6.0,True,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Industry Average,7.0,True,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,Industry Average,6.0,True,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,Industry Average,5.0,True,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,Industry Average,5.0,True,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,Industry Average,5.0,True,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,Industry Average,5.0,True,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,Industry Average,4.0,True,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,Industry Average,4.0,True,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Industry Average,4.0,True,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Industry Average,4.0,True,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Industry Average,4.0,True,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,Industry Average,3.0,True,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,Industry Average,2.0,True,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,O2,5.0,False,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,O2,5.0,False,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,O2,6.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,O2,5.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,O2,6.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,O2,7.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,O2,7.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,O2,5.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,O2,4.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,O2,3.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,O2,2.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Sky Mobile,3.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Sky Mobile,4.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Sky Mobile,3.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,Sky Mobile,1.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,Sky Mobile,2.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Talk Mobile,6.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Talk Mobile,8.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Talk Mobile,12.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Talk Mobile,11.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Talk Mobile,12.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Talk Mobile,6.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Talk Mobile,9.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Talk Mobile,8.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Talk Mobile,8.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Talk Mobile,8.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Talk Mobile,9.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,TalkTalk Group,16.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,TalkTalk Group,9.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,TalkTalk Group,6.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,TalkTalk Group,8.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,TalkTalk Group,8.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,TalkTalk Group,9.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,TalkTalk Group,8.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,TalkTalk Group,7.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,TalkTalk Group,5.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Tesco Mobile,2.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Tesco Mobile,0.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,Tesco Mobile,0.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Tesco Mobile,0.4,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Tesco Mobile,2.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Tesco Mobile,2.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Tesco Mobile,3.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,Tesco Mobile,3.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,Tesco Mobile,2.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,Tesco Mobile,1.0,False,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,Three UK,14.0,False,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,Three UK,10.0,False,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,Three UK,7.0,False,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Three UK,2.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Three UK,6.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Three UK,5.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Three UK,6.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Three UK,7.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Three UK,6.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Three UK,6.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Three UK,2.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Three UK,2.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Three UK,2.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,Three UK,4.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,Three UK,2.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,Three UK,3.0,False,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,Virgin Mobile,6.0,False,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,Virgin Mobile,9.0,False,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Virgin Mobile,6.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Virgin Mobile,6.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,Virgin Mobile,10.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,Virgin Mobile,11.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,Virgin Mobile,11.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,Virgin Mobile,11.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Virgin Mobile,6.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Virgin Mobile,7.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Virgin Mobile,9.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Virgin Mobile,5.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Virgin Mobile,3.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Virgin Mobile,3.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Virgin Mobile,3.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Virgin Mobile,4.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Virgin Mobile,8.0,False,mobile_pay_monthly
+2013 Q1,2013-01-01,Mobile pay-monthly,Vodafone,10.0,False,mobile_pay_monthly
+2013 Q2,2013-04-01,Mobile pay-monthly,Vodafone,9.0,False,mobile_pay_monthly
+2013 Q3,2013-07-01,Mobile pay-monthly,Vodafone,10.0,False,mobile_pay_monthly
+2013 Q4,2013-10-01,Mobile pay-monthly,Vodafone,9.0,False,mobile_pay_monthly
+2014 Q1,2014-01-01,Mobile pay-monthly,Vodafone,10.0,False,mobile_pay_monthly
+2014 Q2,2014-04-01,Mobile pay-monthly,Vodafone,9.0,False,mobile_pay_monthly
+2014 Q3,2014-07-01,Mobile pay-monthly,Vodafone,11.0,False,mobile_pay_monthly
+2014 Q4,2014-10-01,Mobile pay-monthly,Vodafone,15.0,False,mobile_pay_monthly
+2015 Q1,2015-01-01,Mobile pay-monthly,Vodafone,14.0,False,mobile_pay_monthly
+2015 Q2,2015-04-01,Mobile pay-monthly,Vodafone,14.0,False,mobile_pay_monthly
+2015 Q3,2015-07-01,Mobile pay-monthly,Vodafone,20.0,False,mobile_pay_monthly
+2015 Q4,2015-10-01,Mobile pay-monthly,Vodafone,32.0,False,mobile_pay_monthly
+2016 Q1,2016-01-01,Mobile pay-monthly,Vodafone,29.0,False,mobile_pay_monthly
+2016 Q2,2016-04-01,Mobile pay-monthly,Vodafone,23.0,False,mobile_pay_monthly
+2016 Q3,2016-07-01,Mobile pay-monthly,Vodafone,18.0,False,mobile_pay_monthly
+2016 Q4,2016-10-01,Mobile pay-monthly,Vodafone,24.0,False,mobile_pay_monthly
+2017 Q1,2017-01-01,Mobile pay-monthly,Vodafone,17.0,False,mobile_pay_monthly
+2017 Q2,2017-04-01,Mobile pay-monthly,Vodafone,11.0,False,mobile_pay_monthly
+2017 Q3,2017-07-01,Mobile pay-monthly,Vodafone,10.0,False,mobile_pay_monthly
+2017 Q4,2017-10-01,Mobile pay-monthly,Vodafone,11.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,Vodafone,9.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,Vodafone,9.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,Vodafone,8.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,Vodafone,7.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,Vodafone,6.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,Vodafone,6.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,Vodafone,7.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,Vodafone,6.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,Vodafone,5.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,Vodafone,4.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,Vodafone,5.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,Vodafone,5.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,Vodafone,4.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,Vodafone,3.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,Vodafone,2.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,Vodafone,1.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,Vodafone,1.0,False,mobile_pay_monthly
+2018 Q1,2018-01-01,Mobile pay-monthly,iD Mobile,10.0,False,mobile_pay_monthly
+2018 Q2,2018-04-01,Mobile pay-monthly,iD Mobile,5.0,False,mobile_pay_monthly
+2018 Q3,2018-07-01,Mobile pay-monthly,iD Mobile,5.0,False,mobile_pay_monthly
+2018 Q4,2018-10-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2019 Q1,2019-01-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2019 Q2,2019-04-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2019 Q3,2019-07-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2019 Q4,2019-10-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2020 Q1,2020-01-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2020 Q2,2020-04-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2020 Q3,2020-07-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2020 Q4,2020-10-01,Mobile pay-monthly,iD Mobile,6.0,False,mobile_pay_monthly
+2021 Q1,2021-01-01,Mobile pay-monthly,iD Mobile,5.0,False,mobile_pay_monthly
+2021 Q2,2021-04-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2021 Q3,2021-07-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2021 Q4,2021-10-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2022 Q1,2022-01-01,Mobile pay-monthly,iD Mobile,3.0,False,mobile_pay_monthly
+2022 Q2,2022-04-01,Mobile pay-monthly,iD Mobile,1.0,False,mobile_pay_monthly
+2022 Q3,2022-07-01,Mobile pay-monthly,iD Mobile,3.0,False,mobile_pay_monthly
+2022 Q4,2022-10-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2023 Q1,2023-01-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2023 Q2,2023-04-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2023 Q3,2023-07-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2023 Q4,2023-10-01,Mobile pay-monthly,iD Mobile,3.0,False,mobile_pay_monthly
+2024 Q1,2024-01-01,Mobile pay-monthly,iD Mobile,4.0,False,mobile_pay_monthly
+2024 Q2,2024-04-01,Mobile pay-monthly,iD Mobile,3.0,False,mobile_pay_monthly
+2024 Q3,2024-07-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2024 Q4,2024-10-01,Mobile pay-monthly,iD Mobile,3.0,False,mobile_pay_monthly
+2025 Q1,2025-01-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2025 Q2,2025-04-01,Mobile pay-monthly,iD Mobile,2.0,False,mobile_pay_monthly
+2011 Q4,2011-10-01,Pay TV,EE (prev. BT),34.0,False,pay_tv
+2012 Q1,2012-01-01,Pay TV,EE (prev. BT),27.0,False,pay_tv
+2012 Q2,2012-04-01,Pay TV,EE (prev. BT),25.0,False,pay_tv
+2012 Q3,2012-07-01,Pay TV,EE (prev. BT),23.0,False,pay_tv
+2012 Q4,2012-10-01,Pay TV,EE (prev. BT),22.0,False,pay_tv
+2013 Q1,2013-01-01,Pay TV,EE (prev. BT),29.0,False,pay_tv
+2013 Q2,2013-04-01,Pay TV,EE (prev. BT),26.0,False,pay_tv
+2013 Q3,2013-07-01,Pay TV,EE (prev. BT),55.0,False,pay_tv
+2013 Q4,2013-10-01,Pay TV,EE (prev. BT),31.0,False,pay_tv
+2014 Q1,2014-01-01,Pay TV,EE (prev. BT),25.0,False,pay_tv
+2014 Q2,2014-04-01,Pay TV,EE (prev. BT),18.0,False,pay_tv
+2014 Q3,2014-07-01,Pay TV,EE (prev. BT),17.0,False,pay_tv
+2014 Q4,2014-10-01,Pay TV,EE (prev. BT),15.0,False,pay_tv
+2015 Q1,2015-01-01,Pay TV,EE (prev. BT),15.0,False,pay_tv
+2015 Q2,2015-04-01,Pay TV,EE (prev. BT),11.0,False,pay_tv
+2015 Q3,2015-07-01,Pay TV,EE (prev. BT),25.0,False,pay_tv
+2015 Q4,2015-10-01,Pay TV,EE (prev. BT),15.0,False,pay_tv
+2016 Q1,2016-01-01,Pay TV,EE (prev. BT),20.0,False,pay_tv
+2016 Q2,2016-04-01,Pay TV,EE (prev. BT),16.0,False,pay_tv
+2016 Q3,2016-07-01,Pay TV,EE (prev. BT),19.0,False,pay_tv
+2016 Q4,2016-10-01,Pay TV,EE (prev. BT),17.0,False,pay_tv
+2017 Q1,2017-01-01,Pay TV,EE (prev. BT),19.0,False,pay_tv
+2017 Q2,2017-04-01,Pay TV,EE (prev. BT),13.0,False,pay_tv
+2017 Q3,2017-07-01,Pay TV,EE (prev. BT),14.0,False,pay_tv
+2017 Q4,2017-10-01,Pay TV,EE (prev. BT),18.0,False,pay_tv
+2018 Q1,2018-01-01,Pay TV,EE (prev. BT),16.0,False,pay_tv
+2018 Q2,2018-04-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2018 Q3,2018-07-01,Pay TV,EE (prev. BT),15.0,False,pay_tv
+2018 Q4,2018-10-01,Pay TV,EE (prev. BT),12.0,False,pay_tv
+2019 Q1,2019-01-01,Pay TV,EE (prev. BT),10.0,False,pay_tv
+2019 Q2,2019-04-01,Pay TV,EE (prev. BT),8.0,False,pay_tv
+2019 Q3,2019-07-01,Pay TV,EE (prev. BT),9.0,False,pay_tv
+2019 Q4,2019-10-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2020 Q1,2020-01-01,Pay TV,EE (prev. BT),9.0,False,pay_tv
+2020 Q2,2020-04-01,Pay TV,EE (prev. BT),5.0,False,pay_tv
+2020 Q3,2020-07-01,Pay TV,EE (prev. BT),10.0,False,pay_tv
+2020 Q4,2020-10-01,Pay TV,EE (prev. BT),8.0,False,pay_tv
+2021 Q1,2021-01-01,Pay TV,EE (prev. BT),8.0,False,pay_tv
+2021 Q2,2021-04-01,Pay TV,EE (prev. BT),5.0,False,pay_tv
+2021 Q3,2021-07-01,Pay TV,EE (prev. BT),6.0,False,pay_tv
+2021 Q4,2021-10-01,Pay TV,EE (prev. BT),4.0,False,pay_tv
+2022 Q1,2022-01-01,Pay TV,EE (prev. BT),5.0,False,pay_tv
+2022 Q2,2022-04-01,Pay TV,EE (prev. BT),6.0,False,pay_tv
+2022 Q3,2022-07-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2022 Q4,2022-10-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2023 Q1,2023-01-01,Pay TV,EE (prev. BT),11.0,False,pay_tv
+2023 Q2,2023-04-01,Pay TV,EE (prev. BT),10.0,False,pay_tv
+2023 Q3,2023-07-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2023 Q4,2023-10-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2024 Q1,2024-01-01,Pay TV,EE (prev. BT),2.0,False,pay_tv
+2024 Q2,2024-04-01,Pay TV,EE (prev. BT),9.0,False,pay_tv
+2024 Q3,2024-07-01,Pay TV,EE (prev. BT),8.0,False,pay_tv
+2024 Q4,2024-10-01,Pay TV,EE (prev. BT),6.0,False,pay_tv
+2025 Q1,2025-01-01,Pay TV,EE (prev. BT),7.0,False,pay_tv
+2025 Q2,2025-04-01,Pay TV,EE (prev. BT),6.0,False,pay_tv
+2011 Q4,2011-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2012 Q1,2012-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2012 Q2,2012-04-01,Pay TV,Industry Average,5.0,True,pay_tv
+2012 Q3,2012-07-01,Pay TV,Industry Average,4.0,True,pay_tv
+2012 Q4,2012-10-01,Pay TV,Industry Average,4.0,True,pay_tv
+2013 Q1,2013-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2013 Q2,2013-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2013 Q3,2013-07-01,Pay TV,Industry Average,6.0,True,pay_tv
+2013 Q4,2013-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2014 Q1,2014-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2014 Q2,2014-04-01,Pay TV,Industry Average,5.0,True,pay_tv
+2014 Q3,2014-07-01,Pay TV,Industry Average,4.0,True,pay_tv
+2014 Q4,2014-10-01,Pay TV,Industry Average,3.0,True,pay_tv
+2015 Q1,2015-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2015 Q2,2015-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2015 Q3,2015-07-01,Pay TV,Industry Average,5.0,True,pay_tv
+2015 Q4,2015-10-01,Pay TV,Industry Average,4.0,True,pay_tv
+2016 Q1,2016-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2016 Q2,2016-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2016 Q3,2016-07-01,Pay TV,Industry Average,4.0,True,pay_tv
+2016 Q4,2016-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2017 Q1,2017-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2017 Q2,2017-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2017 Q3,2017-07-01,Pay TV,Industry Average,5.0,True,pay_tv
+2017 Q4,2017-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2018 Q1,2018-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2018 Q2,2018-04-01,Pay TV,Industry Average,5.0,True,pay_tv
+2018 Q3,2018-07-01,Pay TV,Industry Average,8.0,True,pay_tv
+2018 Q4,2018-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2019 Q1,2019-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2019 Q2,2019-04-01,Pay TV,Industry Average,5.0,True,pay_tv
+2019 Q3,2019-07-01,Pay TV,Industry Average,6.0,True,pay_tv
+2019 Q4,2019-10-01,Pay TV,Industry Average,4.0,True,pay_tv
+2020 Q1,2020-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2020 Q2,2020-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2020 Q3,2020-07-01,Pay TV,Industry Average,5.0,True,pay_tv
+2020 Q4,2020-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2021 Q1,2021-01-01,Pay TV,Industry Average,6.0,True,pay_tv
+2021 Q2,2021-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2021 Q3,2021-07-01,Pay TV,Industry Average,3.0,True,pay_tv
+2021 Q4,2021-10-01,Pay TV,Industry Average,3.0,True,pay_tv
+2022 Q1,2022-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2022 Q2,2022-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2022 Q3,2022-07-01,Pay TV,Industry Average,4.0,True,pay_tv
+2022 Q4,2022-10-01,Pay TV,Industry Average,3.0,True,pay_tv
+2023 Q1,2023-01-01,Pay TV,Industry Average,5.0,True,pay_tv
+2023 Q2,2023-04-01,Pay TV,Industry Average,5.0,True,pay_tv
+2023 Q3,2023-07-01,Pay TV,Industry Average,7.0,True,pay_tv
+2023 Q4,2023-10-01,Pay TV,Industry Average,5.0,True,pay_tv
+2024 Q1,2024-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2024 Q2,2024-04-01,Pay TV,Industry Average,4.0,True,pay_tv
+2024 Q3,2024-07-01,Pay TV,Industry Average,4.0,True,pay_tv
+2024 Q4,2024-10-01,Pay TV,Industry Average,3.0,True,pay_tv
+2025 Q1,2025-01-01,Pay TV,Industry Average,4.0,True,pay_tv
+2025 Q2,2025-04-01,Pay TV,Industry Average,3.0,True,pay_tv
+2011 Q4,2011-10-01,Pay TV,Sky,3.0,False,pay_tv
+2012 Q1,2012-01-01,Pay TV,Sky,3.0,False,pay_tv
+2012 Q2,2012-04-01,Pay TV,Sky,2.0,False,pay_tv
+2012 Q3,2012-07-01,Pay TV,Sky,2.0,False,pay_tv
+2012 Q4,2012-10-01,Pay TV,Sky,2.0,False,pay_tv
+2013 Q1,2013-01-01,Pay TV,Sky,2.0,False,pay_tv
+2013 Q2,2013-04-01,Pay TV,Sky,2.0,False,pay_tv
+2013 Q3,2013-07-01,Pay TV,Sky,2.0,False,pay_tv
+2013 Q4,2013-10-01,Pay TV,Sky,2.0,False,pay_tv
+2014 Q1,2014-01-01,Pay TV,Sky,2.0,False,pay_tv
+2014 Q2,2014-04-01,Pay TV,Sky,2.0,False,pay_tv
+2014 Q3,2014-07-01,Pay TV,Sky,2.0,False,pay_tv
+2014 Q4,2014-10-01,Pay TV,Sky,1.0,False,pay_tv
+2015 Q1,2015-01-01,Pay TV,Sky,1.0,False,pay_tv
+2015 Q2,2015-04-01,Pay TV,Sky,1.0,False,pay_tv
+2015 Q3,2015-07-01,Pay TV,Sky,2.0,False,pay_tv
+2015 Q4,2015-10-01,Pay TV,Sky,1.0,False,pay_tv
+2016 Q1,2016-01-01,Pay TV,Sky,1.0,False,pay_tv
+2016 Q2,2016-04-01,Pay TV,Sky,1.0,False,pay_tv
+2016 Q3,2016-07-01,Pay TV,Sky,1.0,False,pay_tv
+2016 Q4,2016-10-01,Pay TV,Sky,1.0,False,pay_tv
+2017 Q1,2017-01-01,Pay TV,Sky,2.0,False,pay_tv
+2017 Q2,2017-04-01,Pay TV,Sky,1.0,False,pay_tv
+2017 Q3,2017-07-01,Pay TV,Sky,2.0,False,pay_tv
+2017 Q4,2017-10-01,Pay TV,Sky,2.0,False,pay_tv
+2018 Q1,2018-01-01,Pay TV,Sky,2.0,False,pay_tv
+2018 Q2,2018-04-01,Pay TV,Sky,2.0,False,pay_tv
+2018 Q3,2018-07-01,Pay TV,Sky,2.0,False,pay_tv
+2018 Q4,2018-10-01,Pay TV,Sky,2.0,False,pay_tv
+2019 Q1,2019-01-01,Pay TV,Sky,2.0,False,pay_tv
+2019 Q2,2019-04-01,Pay TV,Sky,2.0,False,pay_tv
+2019 Q3,2019-07-01,Pay TV,Sky,2.0,False,pay_tv
+2019 Q4,2019-10-01,Pay TV,Sky,2.0,False,pay_tv
+2020 Q1,2020-01-01,Pay TV,Sky,2.0,False,pay_tv
+2020 Q2,2020-04-01,Pay TV,Sky,1.0,False,pay_tv
+2020 Q3,2020-07-01,Pay TV,Sky,1.0,False,pay_tv
+2020 Q4,2020-10-01,Pay TV,Sky,1.0,False,pay_tv
+2021 Q1,2021-01-01,Pay TV,Sky,2.0,False,pay_tv
+2021 Q2,2021-04-01,Pay TV,Sky,1.0,False,pay_tv
+2021 Q3,2021-07-01,Pay TV,Sky,1.0,False,pay_tv
+2021 Q4,2021-10-01,Pay TV,Sky,1.0,False,pay_tv
+2022 Q1,2022-01-01,Pay TV,Sky,1.0,False,pay_tv
+2022 Q2,2022-04-01,Pay TV,Sky,1.0,False,pay_tv
+2022 Q3,2022-07-01,Pay TV,Sky,1.0,False,pay_tv
+2022 Q4,2022-10-01,Pay TV,Sky,1.0,False,pay_tv
+2023 Q1,2023-01-01,Pay TV,Sky,2.0,False,pay_tv
+2023 Q2,2023-04-01,Pay TV,Sky,2.0,False,pay_tv
+2023 Q3,2023-07-01,Pay TV,Sky,2.0,False,pay_tv
+2023 Q4,2023-10-01,Pay TV,Sky,2.0,False,pay_tv
+2024 Q1,2024-01-01,Pay TV,Sky,2.0,False,pay_tv
+2024 Q2,2024-04-01,Pay TV,Sky,1.0,False,pay_tv
+2024 Q3,2024-07-01,Pay TV,Sky,2.0,False,pay_tv
+2024 Q4,2024-10-01,Pay TV,Sky,2.0,False,pay_tv
+2025 Q1,2025-01-01,Pay TV,Sky,2.0,False,pay_tv
+2025 Q2,2025-04-01,Pay TV,Sky,2.0,False,pay_tv
+2013 Q4,2013-10-01,Pay TV,TalkTalk Group,21.0,False,pay_tv
+2014 Q1,2014-01-01,Pay TV,TalkTalk Group,21.0,False,pay_tv
+2014 Q2,2014-04-01,Pay TV,TalkTalk Group,18.0,False,pay_tv
+2014 Q3,2014-07-01,Pay TV,TalkTalk Group,15.0,False,pay_tv
+2014 Q4,2014-10-01,Pay TV,TalkTalk Group,10.0,False,pay_tv
+2015 Q1,2015-01-01,Pay TV,TalkTalk Group,12.0,False,pay_tv
+2015 Q2,2015-04-01,Pay TV,TalkTalk Group,14.0,False,pay_tv
+2015 Q3,2015-07-01,Pay TV,TalkTalk Group,14.0,False,pay_tv
+2015 Q4,2015-10-01,Pay TV,TalkTalk Group,14.0,False,pay_tv
+2016 Q1,2016-01-01,Pay TV,TalkTalk Group,9.0,False,pay_tv
+2016 Q2,2016-04-01,Pay TV,TalkTalk Group,7.0,False,pay_tv
+2016 Q3,2016-07-01,Pay TV,TalkTalk Group,6.0,False,pay_tv
+2016 Q4,2016-10-01,Pay TV,TalkTalk Group,9.0,False,pay_tv
+2017 Q1,2017-01-01,Pay TV,TalkTalk Group,7.0,False,pay_tv
+2017 Q2,2017-04-01,Pay TV,TalkTalk Group,6.0,False,pay_tv
+2017 Q3,2017-07-01,Pay TV,TalkTalk Group,8.0,False,pay_tv
+2017 Q4,2017-10-01,Pay TV,TalkTalk Group,10.0,False,pay_tv
+2018 Q1,2018-01-01,Pay TV,TalkTalk Group,8.0,False,pay_tv
+2018 Q2,2018-04-01,Pay TV,TalkTalk Group,7.0,False,pay_tv
+2018 Q3,2018-07-01,Pay TV,TalkTalk Group,8.0,False,pay_tv
+2018 Q4,2018-10-01,Pay TV,TalkTalk Group,7.0,False,pay_tv
+2019 Q1,2019-01-01,Pay TV,TalkTalk Group,14.0,False,pay_tv
+2019 Q2,2019-04-01,Pay TV,TalkTalk Group,9.0,False,pay_tv
+2019 Q3,2019-07-01,Pay TV,TalkTalk Group,8.0,False,pay_tv
+2019 Q4,2019-10-01,Pay TV,TalkTalk Group,8.0,False,pay_tv
+2020 Q1,2020-01-01,Pay TV,TalkTalk Group,7.0,False,pay_tv
+2020 Q2,2020-04-01,Pay TV,TalkTalk Group,6.0,False,pay_tv
+2020 Q3,2020-07-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2020 Q4,2020-10-01,Pay TV,TalkTalk Group,5.0,False,pay_tv
+2021 Q1,2021-01-01,Pay TV,TalkTalk Group,5.0,False,pay_tv
+2021 Q2,2021-04-01,Pay TV,TalkTalk Group,5.0,False,pay_tv
+2021 Q3,2021-07-01,Pay TV,TalkTalk Group,2.0,False,pay_tv
+2021 Q4,2021-10-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2022 Q1,2022-01-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2022 Q2,2022-04-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2022 Q3,2022-07-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2022 Q4,2022-10-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2023 Q1,2023-01-01,Pay TV,TalkTalk Group,4.0,False,pay_tv
+2023 Q2,2023-04-01,Pay TV,TalkTalk Group,4.0,False,pay_tv
+2023 Q3,2023-07-01,Pay TV,TalkTalk Group,1.0,False,pay_tv
+2023 Q4,2023-10-01,Pay TV,TalkTalk Group,2.0,False,pay_tv
+2024 Q1,2024-01-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2024 Q2,2024-04-01,Pay TV,TalkTalk Group,2.0,False,pay_tv
+2024 Q3,2024-07-01,Pay TV,TalkTalk Group,2.0,False,pay_tv
+2024 Q4,2024-10-01,Pay TV,TalkTalk Group,2.0,False,pay_tv
+2025 Q1,2025-01-01,Pay TV,TalkTalk Group,3.0,False,pay_tv
+2025 Q2,2025-04-01,Pay TV,TalkTalk Group,1.0,False,pay_tv
+2011 Q4,2011-10-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2012 Q1,2012-01-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2012 Q2,2012-04-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2012 Q3,2012-07-01,Pay TV,Virgin Media,6.0,False,pay_tv
+2012 Q4,2012-10-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2013 Q1,2013-01-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2013 Q2,2013-04-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2013 Q3,2013-07-01,Pay TV,Virgin Media,6.0,False,pay_tv
+2013 Q4,2013-10-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2014 Q1,2014-01-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2014 Q2,2014-04-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2014 Q3,2014-07-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2014 Q4,2014-10-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2015 Q1,2015-01-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2015 Q2,2015-04-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2015 Q3,2015-07-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2015 Q4,2015-10-01,Pay TV,Virgin Media,3.0,False,pay_tv
+2016 Q1,2016-01-01,Pay TV,Virgin Media,4.0,False,pay_tv
+2016 Q2,2016-04-01,Pay TV,Virgin Media,5.0,False,pay_tv
+2016 Q3,2016-07-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2016 Q4,2016-10-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2017 Q1,2017-01-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2017 Q2,2017-04-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2017 Q3,2017-07-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2017 Q4,2017-10-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2018 Q1,2018-01-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2018 Q2,2018-04-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2018 Q3,2018-07-01,Pay TV,Virgin Media,19.0,False,pay_tv
+2018 Q4,2018-10-01,Pay TV,Virgin Media,10.0,False,pay_tv
+2019 Q1,2019-01-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2019 Q2,2019-04-01,Pay TV,Virgin Media,11.0,False,pay_tv
+2019 Q3,2019-07-01,Pay TV,Virgin Media,14.0,False,pay_tv
+2019 Q4,2019-10-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2020 Q1,2020-01-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2020 Q2,2020-04-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2020 Q3,2020-07-01,Pay TV,Virgin Media,11.0,False,pay_tv
+2020 Q4,2020-10-01,Pay TV,Virgin Media,12.0,False,pay_tv
+2021 Q1,2021-01-01,Pay TV,Virgin Media,17.0,False,pay_tv
+2021 Q2,2021-04-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2021 Q3,2021-07-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2021 Q4,2021-10-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2022 Q1,2022-01-01,Pay TV,Virgin Media,10.0,False,pay_tv
+2022 Q2,2022-04-01,Pay TV,Virgin Media,10.0,False,pay_tv
+2022 Q3,2022-07-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2022 Q4,2022-10-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2023 Q1,2023-01-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2023 Q2,2023-04-01,Pay TV,Virgin Media,10.0,False,pay_tv
+2023 Q3,2023-07-01,Pay TV,Virgin Media,20.0,False,pay_tv
+2023 Q4,2023-10-01,Pay TV,Virgin Media,13.0,False,pay_tv
+2024 Q1,2024-01-01,Pay TV,Virgin Media,11.0,False,pay_tv
+2024 Q2,2024-04-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2024 Q3,2024-07-01,Pay TV,Virgin Media,9.0,False,pay_tv
+2024 Q4,2024-10-01,Pay TV,Virgin Media,7.0,False,pay_tv
+2025 Q1,2025-01-01,Pay TV,Virgin Media,8.0,False,pay_tv
+2025 Q2,2025-04-01,Pay TV,Virgin Media,5.0,False,pay_tv
